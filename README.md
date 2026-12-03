@@ -10,11 +10,14 @@
 
 # 👨‍💻 Sobre mí
 
-Actualmente estoy cursando **dos bootcamps intensivos enfocados en Desarrollo Web Full Stack y Ciberseguridad**, donde estoy construyendo una base técnica sólida mediante **proyectos reales, laboratorios y ejercicios prácticos**.
+Me gusta entender cómo funcionan las aplicaciones por dentro y cómo hacerlas más fáciles de mantener. Mi formación en sistemas, redes y ciberseguridad me ayuda a tener en cuenta el entorno donde se ejecuta una aplicación y a pensar en la seguridad desde el desarrollo.
 
-Gracias a mi formación previa en **sistemas y redes**, abordo el desarrollo con una visión técnica más amplia, entendiendo no solo cómo construir aplicaciones, sino también **cómo interactúan con sistemas, redes y controles de seguridad**.
+Durante mis prácticas en Bershka aprendí a trabajar sobre una tienda online con código existente, a revisar cambios con el equipo y a comprobar que las mejoras respetaban el comportamiento de la aplicación. Aprendo rápido cuando me incorporo a un proyecto, organizo mis tareas y, cuando surge un problema, me gusta compartir lo que he averiguado para buscar una solución en equipo.
 
-Este perfil de GitHub documenta mi **proceso de aprendizaje, crecimiento técnico y evolución profesional**.
+En este GitHub comparto proyectos en los que he trabajado tanto en la interfaz como en el backend. Entre ellos están EcoAula y La Última Puerta, dos proyectos en equipo donde apliqué integración con APIs REST y pruebas automatizadas.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-David%20Navarro-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/davidnavarrooliver-fullstack)
+[![GitHub](https://img.shields.io/badge/GitHub-David--Navarro--Oliver-black?style=flat&logo=github)](https://github.com/David-Navarro-Oliver)
 
 ---
 
