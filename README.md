@@ -28,8 +28,8 @@ En este GitHub comparto proyectos en los que he trabajado tanto en la interfaz c
 - Incorporar pruebas automatizadas y revisiones de código para detectar regresiones al introducir cambios.
 - Aplicar criterios de accesibilidad y seguridad desde el desarrollo.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-David%20Navarro-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/davidnavarrooliver-fullstack)
-[![GitHub](https://img.shields.io/badge/GitHub-David--Navarro--Oliver-black?style=flat&logo=github)](https://github.com/David-Navarro-Oliver)
+[![Ver mis pull requests públicas](https://img.shields.io/badge/Ver%20mis%20pull%20requests%20p%C3%BAblicas-24292f?style=flat&logo=github&logoColor=white)](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ADavid-Navarro-Oliver&type=pullrequests)
+
 ---
 
 # 🛠️ Stack Tecnológico
