@@ -23,16 +23,13 @@ En este GitHub comparto proyectos en los que he trabajado tanto en la interfaz c
 
 # 🎯 Enfoque actual
 
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat&logo=javascript&logoColor=F7DF1E)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat)
-![Cybersecurity](https://img.shields.io/badge/Cybersecurity-Security-blue)
+- Evolucionar aplicaciones frontend con Vue, Nuxt y TypeScript, cuidando la reutilización de componentes y la mantenibilidad del código.
+- Construir proyectos full stack que conecten interfaces web con APIs REST y bases de datos.
+- Incorporar pruebas automatizadas y revisiones de código para detectar regresiones al introducir cambios.
+- Aplicar criterios de accesibilidad y seguridad desde el desarrollo.
 
-- Construcción de aplicaciones web completas (frontend + backend)
-- Aplicación de principios de **seguridad desde el desarrollo**
-- Mejora continua del **código, arquitectura y documentación**
-- Experiencia práctica con **herramientas de ciberseguridad**
-
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-David%20Navarro-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/davidnavarrooliver-fullstack)
+[![GitHub](https://img.shields.io/badge/GitHub-David--Navarro--Oliver-black?style=flat&logo=github)](https://github.com/David-Navarro-Oliver)
 ---
 
 # 🛠️ Stack Tecnológico
