@@ -32,33 +32,57 @@ En este GitHub comparto proyectos en los que he trabajado tanto en la interfaz c
 
 ---
 
-# 🛠️ Stack Tecnológico
+# 🛠️ Stack tecnológico
 
-## 🌐 Desarrollo Web
+## 🌐 Desarrollo web
+
+![Vue](https://img.shields.io/badge/Vue-35495E?style=flat&logo=vuedotjs&logoColor=4FC08D)
+![Nuxt](https://img.shields.io/badge/Nuxt-002E3B?style=flat&logo=nuxt&logoColor=00DC82)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Pinia](https://img.shields.io/badge/Pinia-F7D336?style=flat)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
+![Sass](https://img.shields.io/badge/Sass-CC6699?style=flat&logo=sass&logoColor=white)
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat&logo=javascript&logoColor=F7DF1E)
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=flat&logo=bootstrap&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-38B2AC?style=flat&logo=tailwindcss&logoColor=white)
 
-- Diseño responsive (Flexbox / Grid)
-- Consumo de APIs REST
-- Control de versiones con Git y GitHub
+- Diseño adaptable con Flexbox y Grid.
+- Consumo de APIs REST desde el frontend.
+- Control de versiones con Git y GitHub.
+- Componentes reutilizables con Vue Composition API y gestión del estado con Pinia.
+- Renderizado en servidor (SSR) e hidratación con Nuxt.
+- Internacionalización (i18n) y criterios de accesibilidad en interfaces web.
+- Carga diferida de recursos y renderizado virtual de contenido.
 
 ---
 
 ## ⚙️ Backend y datos
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat)
-![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat&logo=spring)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 
-- Desarrollo backend con Java
-- Arquitectura cliente-servidor
-- Bases de datos relacionales
-- APIs REST
+- Desarrollo backend con Java y Spring Boot.
+- Arquitectura cliente-servidor e integración entre frontend y backend.
+- Desarrollo de APIs REST.
+- Trabajo con bases de datos relacionales y MySQL.
+
+---
+
+## 🧪 Pruebas y colaboración
+
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat&logo=vitest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat)
+![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat&logo=junit5&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white)
+
+- Pruebas de regresión para verificar el comportamiento de la aplicación tras introducir cambios.
+- Pruebas unitarias, de integración y de extremo a extremo con Vitest, JUnit y Playwright en proyectos.
+- Revisión de código mediante pull requests y seguimiento de tareas en Jira dentro de equipos Scrum.
 
 ---
 
@@ -66,29 +90,28 @@ En este GitHub comparto proyectos en los que he trabajado tanto en la interfaz c
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![OWASP](https://img.shields.io/badge/OWASP-000000?style=flat&logo=owasp&logoColor=white)
-![Networking](https://img.shields.io/badge/Networking-TCP/IP-blue)
+![Redes](https://img.shields.io/badge/Redes-TCP%2FIP-blue?style=flat)
 
-- Redes (TCP/IP, DNS, HTTP)
-- OWASP Top 10
-- Pentesting básico
-- Análisis de vulnerabilidades
-- Seguridad en aplicaciones
+- Fundamentos de redes y protocolos TCP/IP, DNS y HTTP.
+- Seguridad de aplicaciones web y riesgos recogidos en OWASP Top 10.
+- Análisis de vulnerabilidades y fundamentos de pentesting en laboratorios controlados.
+- Uso de Linux en entornos de prácticas.
 
 ---
 
 ## 🛡️ Herramientas de seguridad
 
 ![Nmap](https://img.shields.io/badge/Nmap-004170?style=flat)
-![BurpSuite](https://img.shields.io/badge/BurpSuite-FF6633?style=flat)
+![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=flat)
 ![Metasploit](https://img.shields.io/badge/Metasploit-2A2A2A?style=flat)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 
-- **Reconocimiento y escaneo:** Nmap
-- **Seguridad web:** Burp Suite
-- **Explotación y laboratorio:** Metasploit
-- **Análisis de tráfico:** Wireshark
-- **Entornos y despliegue:** Docker
+- **Nmap** · Reconocimiento y escaneo de redes.
+- **Burp Suite** · Evaluación de la seguridad de aplicaciones web.
+- **Metasploit** · Prácticas de validación de vulnerabilidades en laboratorio.
+- **Wireshark** · Captura y análisis de tráfico de red.
+- **Docker** · Preparación y despliegue de entornos de desarrollo y laboratorio.
 
 ---
 
