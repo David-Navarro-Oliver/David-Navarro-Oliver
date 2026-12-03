@@ -1,12 +1,11 @@
 # 👋 Hola, soy David Navarro
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-David%20Navarro-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/david-navarro-oliver/)
+💻 Desarrollador Full Stack Junior con experiencia frontend en Bershka (Inditex).  
+🛠️ Vue, Nuxt, TypeScript y Pinia · Proyectos full stack con Java, Spring Boot y APIs REST.  
+🔐 Formación en sistemas, redes y ciberseguridad.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-David%20Navarro-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/davidnavarrooliver-fullstack)
 [![GitHub](https://img.shields.io/badge/GitHub-David--Navarro--Oliver-black?style=flat&logo=github)](https://github.com/David-Navarro-Oliver)
-
-💻 Desarrollador Full Stack en formación  
-🔐 Enfoque en desarrollo seguro y ciberseguridad  
-🧠 Formación en Sistemas de TI y Redes  
-
 ---
 
 # 👨‍💻 Sobre mí
